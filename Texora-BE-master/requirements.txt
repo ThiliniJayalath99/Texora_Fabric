@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+python-jose[cryptography]
+passlib[bcrypt]
+SQLAlchemy
+pydantic
+pydantic-settings
+pandas
+numpy
+scikit-learn
+email-validator
+httpx
+pytest
+xgboost
+openai
+google-genai
+google.generativeai
